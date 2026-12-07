@@ -17,9 +17,9 @@ void _setup_gpio() {
     pinMode(BTN_NEXT_PIN, INPUT_PULLUP);
     pinMode(BTN_SEL_PIN, INPUT_PULLUP);
 
-    bruceConfigPins.i2c_bus = {(gpio_num_t)8, (gpio_num_t)9}; // sda, scl
-    bruceConfigPins.rfTx = 0;
-    bruceConfigPins.rfRx = 1;
+    bruceConfigPins.i2c_bus = {(gpio_num_t)8, (gpio_num_t)9};
+    bruceConfigPins.rfTx = -1;
+    bruceConfigPins.rfRx = -1;
     bruceConfigPins.irTx = 0;
     bruceConfigPins.irRx = 1;
     bruceConfigPins.rotation = 1;
